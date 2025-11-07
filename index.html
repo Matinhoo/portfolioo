@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Mattar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Pedro Mattar</div>
+    <ul class="menu">
+      <div class="toggle-tema">
+        <input type="checkbox" id="switchTema" checked>
+        <div class="switch-tema-container">
+          <label for="switchTema" class="slider-tema">
+            <span class="icone-sol">🌙</span>
+            <span class="icone-lua">☀️</span>
+            <span class="toggle-thumb"></span>
+          </label>
+        </div>
+        
+        </label>
+      </div>
+      
+      <li><a href="#" id="openAbout">Quem Sou Eu</a></li>
+      <li><a href="#" class="abrirskills">Skills</a></li>
+      <li><a href="#" class="abrirprojetos">Projetos</a></li>
+    </ul>
+  </nav>
+  
+    <header class="intro">
+        <h1>Olá, eu sou <span class="destacado">Pedro Mattar!</span></h1>
+        <h2>Desenvolvedor Full-Stack | Criador de experiências digitais</h2>
+        <p>Faço seu projeto tomar forma!</p>
+        <a href="https://github.com/Matinhoo" target="_blank" class="acessargithub">Clique Aqui Para Acessar Meu GitHub!</a>
+        <button id="btnContato">Entre em contato</button>
+    </header>
+
+    <div id="modalAbout" class="modal">
+      <div class="modal-content">
+        <span class="botaoClose" id="closeAbout">&times;</span>
+        <h2>Quem Sou Eu</h2>
+        <p>
+          Sou <span class="destacado">Pedro Mattar</span>, um desenvolvedor front-end dedicado com a intenção de fazer o melhor trabalho para você!
+          Sou de Belo Horizonte, nasci em 2008 e atualmente curso o segundo ano do ensino médio no colégio Cotemig
+        </p>
+        <img src="B7F8808A-471C-42D3-B73A-35888B976064.jpeg" alt="" class="img">
+      </div>
+    </div>
+
+    
+
+<div id="modalSkills" class="modal">
+  <div class="modal-content skills-content">
+    <span class="botaoClose" id="closeSkills">&times;</span>
+    <h2>Minhas Skills</h2>
+
+    <div class="skills-container">
+      <h3>Hard Skills</h3>
+      <ul class="skills-list">
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>C#</li>
+        <li>Git & GitHub</li>
+        <li>My SQL</li>
+      </ul>
+
+      <div class="skillstlgd"></div>
+
+      <h3>Soft Skills</h3>
+      <ul class="skills-list">
+        <li>Comunicação clara e empática</li>
+        <li>Trabalho em equipe</li>
+        <li>Resolução criativa de problemas</li>
+        <li>Organização e foco</li>
+        <li>Adaptabilidade e curiosidade</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div id="modalProjetos" class="modal">
+  <div class="conteudo-projetos">
+    <span class="fechar-modal" id="closeProjetos">&times;</span>
+    <h2><br>Meus Projetos</h2>
+
+    <div class="lista-projetos">
+      <div class="projeto-item">
+        <h3>Tabela Periótica</h3>
+        <p>Meu primeiro projeto real em html/css, feito exclusivamente com tabl,e o que foi uma tecnologia desafiadora pela sua antiguidade</p>
+      </div>
+      <div class="projeto-item">
+        <h3>Site da Livraria</h3>
+        <p>Outro grande projeto, feito com técnicas mais modernas de html/css, com responsividade e css seguindo a teoria das cores</p>
+        <h3><br>Você pode conferir mais no meu GitHub!</h3>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modalContato" class="modal">
+  <div class="modal-content form-bgl">
+    <span class="botaoClose" id="closeContato">&times;</span>
+    <h2>Entre em Contato</h2>
+
+    <form class="form-contato">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" placeholder="Seu nome" required>
+
+      <label>Telefone</label>
+      <input type="tel" placeholder="(31)99999-9999" id="telefone"  oninput=mascara_telefone() maxlength="14">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="seuemail@email.com" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem..." required></textarea>
+
+      <button type="submit" id="cordotxt">Enviar</button>
+    </form>
+  </div>
+</div>
+
+<!-- ajeitar o css do submit depois -->
+
+<footer class="rodape">
+  <p>pedromattar18@gmail.com</p>
+  <p>(31) 99930-8775</p>
+  <p>© 2025 Pedro Mattar — Todos os direitos reservados.</p>
+</footer>
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
